@@ -1,6 +1,6 @@
 <div align="center">
 
-# XXD Panel 275｜Naive Badge
+# XXD Panel 275｜Borderless Scene · Dry-Brush Flat Colour · Paper Coffee Bag
 
 **Turns the subject of your photo into one small, rounded, slightly clumsy handmade badge.**
 
@@ -19,10 +19,31 @@
 
 ## What it is
 
+A full-frame scene shrinks into a small picture with ragged edges, floating at the centre of fibrous paper. Short handwritten words sit outside the image, usually with a little icon as well.
+
+**What to look for**
+
+<table>
+  <tr>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-01.png" alt="Leave room around the ice flow"><br><strong>Leave room around the ice flow</strong><br>In the glacier valley image, the words “冰川仍在” (The glacier remains) sit at the bottom, with a small line of text beneath. The rock faces on either side are painted densely, while the sky and the space around them are left open. The warm-toned paper remains open around the scene, and against the dark rocks it makes the ice look bright and clear.</td>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-03.png" alt="A picture-book sky for sturdy panels"><br><strong>A picture-book sky for sturdy panels</strong><br>In the solar panel image, dry brush makes the blue panels look rough, and the white grid lines wobble and break. Above them, there's a sun and two blue clouds. The industrial equipment and picture-book sky sit side by side, making the panels look like toys basking in the sun.</td>
+  </tr>
+</table>
+
+**Steal this trick:** Paint the scene as a neat rectangle and it looks like a picture stuck on top. Let the edges of the painted scene break up on their own: leave out the frame, and let the colour trail off wherever it will. Then the image and paper feel like one. A lakeside campsite works too: paint the tent solidly, and make the grass sparser towards the edges.
+
+Copy this line:
+
+> Warm off-white fibrous rough paper, a small borderless scene in the centre painted with matte gouache and dry crayon, with slightly wobbly outlines, uneven colour, a low-saturation palette, short handwritten words and a minimal little mark.
+
+**When to use it:** Use this for wide landscapes or outdoor group photos: snowy mountains, flower fields, pine woods in the mist, or people gathered around a campfire.
+
+**Formerly:** Naive Badge<br>**Keywords:** Naive icon · Gouache on paper · Handmade badge · Low-key colour · Memory symbol
+
+### Good to know
+
 A Skill for AI agents such as Claude Code and Codex. Give it a photo and it paints a finished PNG following the original Panel 275 prompt.
 
-- **What it looks like:** Your photo stays; the subject is simplified into rounded, slightly awkward, not-quite-symmetrical shapes with natural hand-drawn outlines, a few colour blocks and one or two telling details. It is coloured in matte gouache, coloured pencil, wax pastel and dry-brush pigment, leaving paper fibres, grain, light fading and uneven coverage. Colours come from the photo and are softened into a small, gentle palette of warm off-white, misty blue, grey-green, muted red, pale yellow and ochre. The badge is small in generous whitespace, with a line of tiny lettering like a stamp or collector's label.
-- **Keywords:** Naive icon · Gouache on paper · Handmade badge · Low-key colour · Memory symbol
 - **What you can make:** A top–bottom comparison (photo above, design below), a left–right comparison, the design alone, or a wallpaper set for phone, tablet, desktop and watch. Pick several at once, at any ratio or exact pixel size.
 - **What it is not:** Not a filter and not a template: every image is redrawn from your photo, and each photo is its own job.
 

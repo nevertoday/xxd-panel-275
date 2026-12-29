@@ -1,5 +1,5 @@
 {
-  "skill_description": "XXD Panel 275｜Naive Badge: keeps the photo and reduces its most recognisable subject to one small handmade badge — rounded, slightly clumsy, not quite symmetrical shapes with natural hand-drawn outlines and a few colour blocks, in matte gouache, coloured pencil, wax pastel and dry-brush pigment on fibrous paper — in a soft, low-key palette of warm off-white, misty blue, grey-green, gentle red, pale yellow and ochre drawn from the photo, set small in generous whitespace with a tiny stamp-like or handwritten label. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-275 or asks for a naive folk badge, handmade gouache icon or picture-book style mark from a photo.",
+  "skill_description": "XXD Panel 275｜Borderless Scene · Dry-Brush Flat Colour · Paper Coffee Bag: keeps the photo and reduces its most recognisable subject to one small handmade badge — rounded, slightly clumsy, not quite symmetrical shapes with natural hand-drawn outlines and a few colour blocks, in matte gouache, coloured pencil, wax pastel and dry-brush pigment on fibrous paper — in a soft, low-key palette of warm off-white, misty blue, grey-green, gentle red, pale yellow and ochre drawn from the photo, set small in generous whitespace with a tiny stamp-like or handwritten label. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-275 or asks for a naive folk badge, handmade gouache icon or picture-book style mark from a photo. Formerly Naive Badge.",
   "short_description": "不封边小景·干画笔平涂·咖啡豆纸袋：把照片主体收成一枚圆润略笨、带水粉蜡笔颗粒的手工小徽章",
   "zh-CN": {
     "name": "不封边小景·干画笔平涂·咖啡豆纸袋",
@@ -35,7 +35,24 @@
     ]
   },
   "en": {
-    "name": "Naive Badge",
+    "name": "Borderless Scene · Dry-Brush Flat Colour · Paper Coffee Bag",
+    "old_name": "Naive Badge",
+    "open": "A full-frame scene shrinks into a small picture with ragged edges, floating at the centre of fibrous paper. Short handwritten words sit outside the image, usually with a little icon as well.",
+    "points": [
+      {
+        "title": "Leave room around the ice flow",
+        "text": "In the glacier valley image, the words “冰川仍在” (The glacier remains) sit at the bottom, with a small line of text beneath. The rock faces on either side are painted densely, while the sky and the space around them are left open. The warm-toned paper remains open around the scene, and against the dark rocks it makes the ice look bright and clear.",
+        "sample": "sample-01.png"
+      },
+      {
+        "title": "A picture-book sky for sturdy panels",
+        "text": "In the solar panel image, dry brush makes the blue panels look rough, and the white grid lines wobble and break. Above them, there's a sun and two blue clouds. The industrial equipment and picture-book sky sit side by side, making the panels look like toys basking in the sun.",
+        "sample": "sample-03.png"
+      }
+    ],
+    "trick": "Paint the scene as a neat rectangle and it looks like a picture stuck on top. Let the edges of the painted scene break up on their own: leave out the frame, and let the colour trail off wherever it will. Then the image and paper feel like one. A lakeside campsite works too: paint the tent solidly, and make the grass sparser towards the edges.",
+    "trick_prompt": "Warm off-white fibrous rough paper, a small borderless scene in the centre painted with matte gouache and dry crayon, with slightly wobbly outlines, uneven colour, a low-saturation palette, short handwritten words and a minimal little mark.",
+    "when": "Use this for wide landscapes or outdoor group photos: snowy mountains, flower fields, pine woods in the mist, or people gathered around a campfire.",
     "tagline": "Turns the subject of your photo into one small, rounded, slightly clumsy handmade badge.",
     "look": "Your photo stays; the subject is simplified into rounded, slightly awkward, not-quite-symmetrical shapes with natural hand-drawn outlines, a few colour blocks and one or two telling details. It is coloured in matte gouache, coloured pencil, wax pastel and dry-brush pigment, leaving paper fibres, grain, light fading and uneven coverage. Colours come from the photo and are softened into a small, gentle palette of warm off-white, misty blue, grey-green, muted red, pale yellow and ochre. The badge is small in generous whitespace, with a line of tiny lettering like a stamp or collector's label.",
     "traits": ["Naive icon", "Gouache on paper", "Handmade badge", "Low-key colour", "Memory symbol"],
@@ -51,10 +68,27 @@
     ]
   },
   "ja": {
-    "name": "素朴なバッジ",
-    "tagline": "写真の主役を、丸くて少し不器用な手作りの小さなバッジにします。",
+    "name": "ふちなし小景・ドライブラシのベタ塗り・珈琲豆の紙袋",
+    "old_name": "素朴なバッジ",
+    "open": "画面いっぱいの実景が、ふちのほつれた小さな絵に縮まり、繊維の粗い紙の中央に浮かんでいます。絵の外には手書きの短い言葉が添えられ、小さな印も入っていることが多いです。",
+    "points": [
+      {
+        "title": "四方の余白で氷の道を引き立てる",
+        "text": "氷河の山あいの絵には、タイトルに「冰川仍在」（氷河は今もここに）とあり、その下に小さな1行が添えられています。左右の岩山はぎゅっと塗り込まれ、空とその周りには余白があります。外側に広がる生成り色の紙が濃い岩肌を引き立て、氷の道をすっと明るく見せています。",
+        "sample": "sample-01.png"
+      },
+      {
+        "title": "無骨な太陽光パネルに絵本の空",
+        "text": "太陽光パネルの絵では、ドライブラシで青いパネルをざらりと塗り、白い格子線は少しゆがんでかすれています。パネルの上には、太陽と青い雲が2つ添えられています。工業設備と絵本の空が並ぶことで、青いパネルが日なたぼっこをするおもちゃのように見えてきます。",
+        "sample": "sample-03.png"
+      }
+    ],
+    "trick": "四角くきっちり描くと、貼り付けた絵のように見えます。絵のまとまりの端を自然に散らし、外枠を描かず、色をところどころかすれさせると、絵と紙がひと続きになります。湖畔のキャンプを描くのもいいですね。テントはしっかり塗り、草地は外に向かうほどまばらにします。",
+    "trick_prompt": "生成り色の繊維が粗い紙。中央に、マットなガッシュとクレヨンのかすれ塗りで、枠のない小さな風景を描く。輪郭は少しゆがみ、塗りは不均一。低彩度の配色。手書きの短い言葉と、ごく簡素な小さな印を添える。",
+    "when": "広々とした風景や屋外の集合写真に使えます。雪山、花畑、霧の中の松林、または焚き火を囲む人たちに。",
+    "tagline": "写真の主役を、丸みのある少し不器用な手作りの小さなバッジに仕立てます。",
     "look": "元の写真は残し、主役は丸みがあって少し不器用で、左右が完全には揃わない形に簡略化します。手描きの輪郭は太さが自然に揺れ、色面は少なく、決め手になる細部をひとつふたつだけ残します。マットなガッシュ、色鉛筆、クレヨン、ドライブラシの顔料で塗り、紙の繊維、粒子、軽い色落ち、むらのある塗りを残します。色は写真から取り、生成り、霧のような青、灰緑、柔らかな赤、淡い黄、黄土といった穏やかな少数色にまとめます。バッジは小さく余白は大きく、はんこやコレクションラベルのような小さな文字が一行添えられます。",
-    "traits": ["素朴なアイコン", "ガッシュと紙", "手作りバッジ", "穏やかな色", "記憶の記号"],
+    "traits": ["素朴なアイコン", "紙の質感を生かしたガッシュ", "手作りバッジ", "刺激を抑えた色", "記憶のシンボル"],
     "good": [
       "丸い形にまとめやすい単純な主役：子犬、ティーカップ、サボテンの鉢",
       "決め手になる動作や関係がある瞬間：花を抱えた人、日なたぼっこの猫、自転車の子ども",
@@ -67,10 +101,27 @@
     ]
   },
   "ko": {
-    "name": "소박한 배지",
-    "tagline": "사진 속 주인공을 둥글고 조금 서툰 손으로 만든 작은 배지로 바꿉니다.",
+    "name": "테두리 없는 풍경 · 드라이 브러시 채색 · 커피 원두 봉투",
+    "old_name": "소박한 배지",
+    "open": "꽉 찬 풍경이 가장자리가 풀린 작은 그림으로 줄어들어, 거친 종이 한가운데 떠 있어요. 그림 바깥에는 손글씨로 짧은 문구를 적고 작은 마크도 곁들이는 경우가 많아요.",
+    "points": [
+      {
+        "title": "주변을 비워 빙하를 돋보이게",
+        "text": "빙하 계곡 그림에는 '冰川仍在'(빙하는 여전히 그 자리에)와 작은 글씨 한 줄이 아래에 적혀 있어요. 양옆의 바위산은 빽빽하게 칠하고, 하늘과 주변은 비워 뒀어요. 바깥의 따뜻한 종이색이 짙은 바위와 대비돼 빙하가 더 맑고 환해 보여요.",
+        "sample": "sample-01.png"
+      },
+      {
+        "title": "단단한 태양광 설비에 동화 같은 하늘",
+        "text": "태양광 패널 그림에서는 드라이 브러시로 파란 판을 거칠게 칠하고, 흰 격자는 비뚤고 군데군데 잉크가 끊긴 듯 그렸어요. 그런데 머리 위에는 해와 파란 구름 두 덩이가 놓였어요. 산업 설비와 동화 같은 하늘이 한데 모여, 파란 판이 햇볕 쬐는 장난감처럼 보여요.",
+        "sample": "sample-03.png"
+      }
+    ],
+    "trick": "네모반듯하게 그리면 붙여 놓은 그림처럼 보여요. 그림 가장자리를 자연스럽게 풀고 바깥 테두리는 그리지 않은 채, 색이 바깥으로 삐져나오는 대로 두면 그림과 종이가 한데 이어져요. 호숫가 야영지를 그릴 때도 써볼 수 있어요. 텐트는 꽉 채워 칠하고, 풀밭은 바깥으로 갈수록 듬성듬성하게 그려요.",
+    "trick_prompt": "거친 종이 결이 살아 있는 미색 섬유지, 중앙에 무광 과슈와 크레용 드라이 터치로 테두리 없는 작은 풍경을 그림, 약간 비뚤어진 윤곽선과 고르지 않은 채색, 채도 낮은 색조, 손글씨 짧은 문구와 아주 간결한 작은 마크",
+    "when": "넓은 풍경이나 야외 단체 사진을 찍을 때 써보세요. 설산, 꽃밭, 안개 속 소나무 숲이나 모닥불 주위에 모인 사람들을 담을 때요.",
+    "tagline": "사진 속 대상을 둥글고 조금 서툰 손맛이 느껴지는, 오래된 그림책에 찍힌 듯한 작은 수제 배지로 바꿔요.",
     "look": "원본 사진은 남기고, 주인공을 둥글고 약간 어설프며 좌우가 완전히 같지 않은 형태로 단순화합니다. 손그림 윤곽은 굵기가 자연스럽게 변하고, 색면은 적게, 결정적인 디테일은 한두 개만 남깁니다. 무광 과슈, 색연필, 크레용, 드라이 브러시 안료로 칠해 종이 섬유와 입자, 살짝 바랜 색, 고르지 않은 칠을 남깁니다. 색은 사진에서 가져와 따뜻한 미색, 안개 낀 파랑, 회녹색, 부드러운 빨강, 연노랑, 황토 같은 순한 몇 가지 색으로 정리합니다. 배지는 작고 여백은 넓으며, 도장이나 수집 라벨 같은 작은 글자가 한 줄 붙습니다.",
-    "traits": ["서툰 아이콘", "과슈와 종이", "수제 배지", "순한 색", "기억의 심벌"],
+    "traits": ["서툴고 정감 있는 아이콘", "종이 질감의 과슈", "수제 배지", "자극이 적은 색감", "기억의 상징"],
     "good": [
       "둥근 형태로 줄이기 쉬운 단순한 주인공: 강아지, 찻잔, 선인장 화분",
       "결정적인 동작이나 관계가 있는 순간: 꽃을 안은 사람, 햇볕 쬐는 고양이, 자전거 타는 아이",
@@ -83,10 +134,27 @@
     ]
   },
   "ar": {
-    "name": "الشارة الساذجة",
-    "tagline": "يحوّل العنصر الرئيسي في صورتك إلى شارة صغيرة مصنوعة باليد، مستديرة وفيها شيء من الخرق.",
+    "name": "مشهد بلا إطار · تلوين مسطح بفرشاة جافة · كيس حبوب قهوة",
+    "old_name": "الشارة الساذجة",
+    "open": "ينكمش مشهد يملأ الإطار إلى لوحة صغيرة بحواف خشنة، تطفو وسط ورق خشن الألياف. وتجاورها كلمات قصيرة مكتوبة باليد، تصحب معظمها علامة صغيرة.",
+    "points": [
+      {
+        "title": "فسحة حول الجليد",
+        "text": "في صورة الوادي الجليدي، تظهر في الأسفل عبارة «冰川仍在» (النهر الجليدي باقٍ) وسطر صغير تحتها. رُسمت الصخور على الجانبين بتلوين كثيف، بينما تُركت السماء وما حولها فارغة. يحيط بها الورق الدافئ المكشوف، فيبرز ممر الجليد بصفائه إلى جوار الصخور الداكنة.",
+        "sample": "sample-01.png"
+      },
+      {
+        "title": "محطة صلبة وسماء طفولية",
+        "text": "في صورة الألواح الشمسية، جعلت الفرشاة الجافة الألواح الزرقاء خشنة الملمس، وتبدو مربعاتها البيضاء مائلة ومتقطعة الخطوط. وفوقها اجتمعت الشمس وسحابتان زرقاوان، في سماء تشبه رسوم كتب الأطفال. حين تجتمع المعدات الصناعية مع سماء مرسومة بأسلوب كتب الأطفال، تبدو الألواح الشمسية الزرقاء كأنها ألعاب تتشمّس.",
+        "sample": "sample-03.png"
+      }
+    ],
+    "trick": "حين تُرسم اللوحة بشكل مربع تماماً، تبدو كأنها صورة ملصقة. اترك حواف كتلة الرسم تتلاشى وحدها؛ لا ترسم إطاراً حولها، ودع اللون يحتك بالورق حيثما وصل، حتى يندمج الرسم بالورق. ويمكن تطبيق ذلك على مخيم عند بحيرة: لوّن الخيام بكتل مصمتة، واجعل العشب أقل كثافة كلما اتجهت إلى الخارج.",
+    "trick_prompt": "ورق عاجي فاتح خشن الألياف، ومشهد صغير بلا إطار في الوسط مرسوم بغواش مطفأ وبالألوان الشمعية بأسلوب الفرك الجاف، بحواف غير منتظمة قليلاً وتلوين متفاوت وألوان منخفضة التشبع، مع كلمات قصيرة مكتوبة باليد وعلامة صغيرة بسيطة.",
+    "when": "يناسب هذا الأسلوب تصوير مناظر واسعة أو صور جماعية في الهواء الطلق: جبالاً مكسوة بالثلج، أو حقول أزهار، أو غابة صنوبر وسط الضباب، أو مجموعة أشخاص حول نار المخيم.",
+    "tagline": "يحوّل موضوع الصورة إلى شارة يدوية صغيرة مستديرة، بسيطة الملامح وغير متقنة قليلاً، كأنها مطبوعة في كتاب مصوّر قديم.",
     "look": "تبقى صورتك، ويُبسَّط العنصر إلى أشكال مستديرة فيها شيء من الخرق وعدم التماثل، بخطوط خارجية يدوية يتفاوت سمكها طبيعياً، وبقع لونية قليلة وتفصيلة أو اثنتين تدلّان عليه. يُلوَّن بالغواش المطفي والأقلام الملوّنة وأقلام الشمع والصبغة بالفرشاة الجافة، مع ألياف الورق وحبيباته وبهتان خفيف وتغطية غير متساوية. تُؤخذ الألوان من الصورة وتُهدَّأ في لوحة صغيرة من الأبيض المائل للبيج والأزرق الضبابي والأخضر الرمادي والأحمر الهادئ والأصفر الفاتح والمغرة. الشارة صغيرة وسط فراغ واسع، ومعها سطر من حروف صغيرة كأنه ختم أو بطاقة مقتنيات.",
-    "traits": ["أيقونة ساذجة", "غواش على ورق", "شارة يدوية", "ألوان هادئة", "رمز للذكرى"],
+    "traits": ["أيقونة مرسومة ببساطة طفولية", "غواش بملمس ورقي", "شارة يدوية الصنع", "ألوان منخفضة التشبع", "رمز من الذاكرة"],
     "good": [
       "عناصر بسيطة تُختصر في أشكال مستديرة: جرو، فنجان شاي، أصيص صبّار",
       "لحظات فيها حركة أو علاقة واحدة دالة: شخص يحمل باقة زهور، قطة تتشمس، طفل على دراجة",
